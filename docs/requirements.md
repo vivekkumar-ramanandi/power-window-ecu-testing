@@ -8,9 +8,9 @@ vehicle speed [km/h, via CAN], battery voltage [V]
 ## Requirements
 | ID | Requirement |
 |---|---|
-**| REQ_01 | When the Up switch is pressed and position < 100 %, the ECU shall drive the motor up within 50 ms. |**
-**| REQ_02 | When the Down switch is pressed and position > 0 %, the ECU shall drive the motor down within 50 ms. |**
-**| REQ_03 | When the switch is released, the motor shall stop within 50 ms. |**
+| REQ_01 | When the Up switch is pressed and position < 100 %, the ECU shall drive the motor up within 50 ms. |
+| REQ_02 | When the Down switch is pressed and position > 0 %, the ECU shall drive the motor down within 50 ms. |
+| REQ_03 | When the switch is released, the motor shall stop within 50 ms. |**
 | REQ_04 | The motor shall stop when the position reaches 100 % (fully closed) or 0 % (fully open). |
 | REQ_05 | If motor current > 8 A while closing, between 4 % and 96 % position, the ECU shall detect a pinch. |
 | REQ_06 | After a pinch is detected, the window shall start moving down within 200 ms and reverse by at least 20 %. |
