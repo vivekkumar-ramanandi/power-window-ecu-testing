@@ -8,12 +8,12 @@ vehicle speed [km/h, via CAN], battery voltage [V]
 ## Requirements
 | ID | Requirement |
 |---|---|
-**| REQ_01 | When the Up switch is pressed and position < 100 %, the ECU shall drive the motor up within 50 ms. |**
-**| REQ_02 | When the Down switch is pressed and position > 0 %, the ECU shall drive the motor down within 50 ms. |**
-**| REQ_03 | When the switch is released, the motor shall stop within 50 ms. |****
+| REQ_01 | When the Up switch is pressed and position < 100 %, the ECU shall drive the motor up within 50 ms. |
+| REQ_02 | When the Down switch is pressed and position > 0 %, the ECU shall drive the motor down within 50 ms. |
+| REQ_03 | When the switch is released, the motor shall stop within 50 ms. |
 | REQ_04 | The motor shall stop when the position reaches 100 % (fully closed) or 0 % (fully open). |
-**| REQ_05 | If motor current > 8 A while closing, between 4 % and 96 % position, the ECU shall detect a pinch. |**
-**| REQ_06 | After a pinch is detected, the window shall start moving down within 200 ms and reverse by at least 20 %. |**
+| REQ_05 | If motor current > 8 A while closing, between 4 % and 96 % position, the ECU shall detect a pinch. |
+| REQ_06 | After a pinch is detected, the window shall start moving down within 200 ms and reverse by at least 20 %. |
 | REQ_07 | Anti-pinch shall be inactive above 96 % position. |
 | REQ_08 | If battery voltage < 9 V or > 16 V, the motor shall not run. |
 | REQ_09 | If the switch CAN message is missing for more than 500 ms **in any state**, the ECU shall stop the motor (if running), enter ERROR and store DTC_SWITCH_TIMEOUT; detection shall happen within 500–520 ms. Until the first message is received, the message age shall count from power-on. |
